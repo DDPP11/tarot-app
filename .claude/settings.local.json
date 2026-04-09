@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Read(//d D:/szu/skill/**)",
+      "Bash(npm create:*)",
+      "Bash(mkdir:*)",
+      "Bash(dir D:\\\\szu\\\\skill\\\\塔罗牌\\\\tarot-app)",
+      "WebFetch(domain:tarot-app-xi.vercel.app)",
+      "Bash(dir \"D:\\\\szu\\\\skill\\\\塔罗牌\")",
+      "Bash(cmd //c \"一键修复部署.bat\")",
+      "Bash(cp -r tarot-app/* .)",
+      "Bash(cp tarot-app/.* .)"
+    ]
+  }
+}
